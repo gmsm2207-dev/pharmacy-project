@@ -1,0 +1,358 @@
+# https://www.toptal.com/developers/gitignore/api/windows,intellij+all,gradle,java,react,node,dotenv,macos 에서 생성됨
+# https://www.toptal.com/developers/gitignore?templates=windows,intellij+all,gradle,java,react,node,dotenv,macos 에서 수정하세요
+
+### dotenv ###
+.env
+
+### IntelliJ+all ###
+# JetBrains IDE(IntelliJ, RubyMine, PhpStorm, AppCode, PyCharm, CLion, Android Studio, WebStorm 및 Rider)를 다룹니다.
+# 참조: https://intellij-support.jetbrains.com/hc/en-us/articles/206544839
+
+# 사용자별 항목
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+
+# AWS 사용자별
+.idea/**/aws.xml
+
+# 생성된 파일
+.idea/**/contentModel.xml
+
+# 민감하거나 변경 빈도가 높은 파일
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+
+# Gradle
+.idea/**/gradle.xml
+.idea/**/라이브러리
+
+# Gradle 및 Maven 자동 가져오기 기능 포함
+Gradle이나 Maven을 자동 가져오기와 함께 사용할 때는 모듈 파일을 제외해야 합니다.
+# 해당 요소들은 다시 생성될 것이며, 이로 인해 혼란이 발생할 수 있습니다. 사용 중인 경우 주석 처리를 해제하세요.
+# 자동 가져오기
+# .idea/artifacts
+# .idea/compiler.xml
+# .idea/jarRepositories.xml
+# .idea/modules.xml
+# .idea/*.iml
+# .idea/modules
+# *.iml
+# *.ipr
+
+# CMake
+cmake-build-*/
+
+# Mongo Explorer 플러그인
+.idea/**/mongoSettings.xml
+
+# 파일 기반 프로젝트 형식
+*.iws
+
+# IntelliJ
+아웃/
+
+# mpeltonen/sbt-idea 플러그인
+.idea_modules/
+
+# JIRA 플러그인
+atlassian-ide-plugin.xml
+
+# Cursive Clojure 플러그인
+.idea/replstate.xml
+
+# SonarLint 플러그인
+.idea/sonarlint/
+
+# Crashlytics 플러그인 (Android Studio 및 IntelliJ용)
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+# 에디터 기반 REST 클라이언트
+.idea/httpRequests
+
+# 안드로이드 스튜디오 3.1 이상 버전의 직렬화된 캐시 파일
+.idea/caches/build_file_checksums.ser
+
+### IntelliJ+all 패치 ###
+# 코드 스타일 설정과 실행 구성 외의 모든 항목은 무시합니다.
+# 팀 내에서 공유되어야 하는 항목들입니다.
+
+.idea/*
+
+!.idea/codeStyles
+!.idea/runConfigurations
+
+### 자바 ###
+# 컴파일된 클래스 파일
+*.class
+
+# 로그 파일
+*.log
+
+# BlueJ 파일
+*.ctxt
+
+# 자바용 모바일 도구(J2ME)
+.mtj.tmp/
+
+# 패키지 파일 #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# 가상 머신 충돌 로그는 http://www.java.com/en/download/help/error_hotspot.xml 에서 확인할 수 있습니다.
+hs_err_pid*
+replay_pid*
+
+### macOS ###
+# 일반
+.DS_Store
+.애플더블
+.LSOverride
+
+# 아이콘은 반드시 두 개의 \r로 끝나야 합니다.
+아이콘
+
+
+# 썸네일
+._*
+
+# 볼륨의 루트에 나타날 수 있는 파일
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.임시 항목
+.쓰레기
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# 원격 AFP 공유에 생성될 수 있는 디렉터리
+.AppleDB
+AppleDesktop
+네트워크 휴지통 폴더
+임시 항목
+.apdisk
+
+### macOS 패치 ###
+# iCloud에서 생성된 파일
+*.icloud
+
+### 노드 ###
+# 로그
+로그
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# 진단 보고서 (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# 런타임 데이터
+피드
+*.pid
+*.seed
+*.pid.lock
+
+# jscoverage/JScover에서 생성된 계측 라이브러리용 디렉토리
+lib-cov
+
+# Istanbul과 같은 도구에서 사용하는 커버리지 디렉토리
+적용 범위
+*.lcov
+
+# 뉴욕시 테스트 커버리지
+.nyc_output
+
+# Grunt 중간 저장소 (https://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+# Bower 종속성 디렉토리 (https://bower.io/)
+bower_components
+
+# node-waf 구성
+.lock-wscript
+
+# 컴파일된 바이너리 애드온 (https://nodejs.org/api/addons.html)
+빌드/릴리스
+
+# 종속성 디렉터리
+node_modules/
+jspm_packages/
+
+# Snowpack 종속성 디렉토리 (https://snowpack.dev/)
+웹 모듈/
+
+# TypeScript 캐시
+*.tsbuildinfo
+
+# 선택 사항 npm 캐시 디렉터리
+.npm
+
+# 선택 사항 ESLint 캐시
+.eslintcache
+
+# 선택 사항인 스타일린트 캐시
+.stylelintcache
+
+# 마이크로번들 캐시
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# 선택 사항 REPL 기록
+.node_repl_history
+
+# 'npm pack'의 출력 결과
+*.tgz
+
+# Yarn 무결성 파일
+.yarn-integrity
+
+# dotenv 환경 변수 파일
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# parcel-bundler 캐시 (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js 빌드 출력
+.다음
+아웃
+
+# Nuxt.js 빌드/출력 생성
+.nuxt
+거리
+
+# 개츠비 파일
+.cache/
+# 프로젝트에서 Next.js가 아닌 Gatsby를 사용하는 경우 공개 라인에 주석을 추가하세요.
+# https://nextjs.org/blog/next-9-1#public-directory-support
+# 공개
+
+# VuePress 빌드 출력
+.vuepress/dist
+
+# VuePress v2.x 임시 및 캐시 디렉토리
+.temp
+
+# Docusaurus 캐시 및 생성된 파일
+.docusaurus
+
+# 서버리스 디렉터리
+.serverless/
+
+# FuseBox 캐시
+.fusebox/
+
+# DynamoDB 로컬 파일
+.dynamodb/
+
+# TernJS 포트 파일
+.tern-port
+
+# VSCode 확장 프로그램 테스트에 사용된 VSCode 버전을 저장합니다.
+.vscode-test
+
+# yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+### 노드 패치 ###
+# 서버리스 Webpack 디렉터리
+.webpack/
+
+# 선택 사항인 스타일린트 캐시
+
+# SvelteKit 빌드/출력 생성
+.svelte-kit
+
+### 리액트 ###
+.DS_*
+**/*.백업.*
+**/*.back.*
+
+노드 모듈
+
+*.sublime*
+
+psd
+엄지
+스케치
+
+### 윈도우 ###
+# 윈도우 썸네일 캐시 파일
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+# 덤프 파일
+*.스택덤프
+
+# 폴더 설정 파일
+[Dd]esktop.ini
+
+# 파일 공유에서 사용되는 휴지통
+$RECYCLE.BIN/
+
+# 윈도우 설치 프로그램 파일
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# 윈도우 바로가기
+*.lnk
+
+### Gradle ###
+.gradle
+**/빌드/
+!src/**/build/
+
+# Gradle GUI 설정을 무시합니다
+gradle-app.setting
+
+# Gradle 래퍼 jar 파일 무시를 방지합니다(.jar 파일은 일반적으로 무시됩니다).
+!gradle-wrapper.jar
+
+# Gradle 래퍼 속성 무시 방지
+!gradle-wrapper.properties
+
+# 프로젝트 캐시
+.gradletasknamecache
+
+# Eclipse Gradle 플러그인이 생성한 파일
+# 이클립스 코어
+.project
+# JDT 관련 (Eclipse Java Development Tools)
+.classpath
+
+### Gradle 패치 ###
+# 자바 힙 덤프
+*.hprof
+
+# https://www.toptal.com/developers/gitignore/api/windows,intellij+all,gradle,java,react,node,dotenv,macos 끝
